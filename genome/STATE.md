@@ -1,20 +1,20 @@
 # culture-01 — state
 
-heartbeat: 2026-11-28 14:12:34Z  (7.39s)
+heartbeat: 2026-11-29 14:15:46Z  (8.55s)
 
 ## body
 - capabilities in genome: 0
 - expressed (costing): 0
 - dormant (free): 0
 - swarm diversity: 0.0 nats — STABLE
-- observed mutation rate: 0.1785 (error threshold 0.231)
+- observed mutation rate: 0.1774 (error threshold 0.231)
 
 ## senses
 - mcp_registry: 263 loci
 - github_skills: 179 loci
-- watching 713 loci with enough history to fit
+- watching 714 loci with enough history to fit
 
-- 697 of them have enough distinct days to fit a rate
+- 699 of them have enough distinct days to fit a rate
 
 ## fastest-spreading right now
 
@@ -22,33 +22,33 @@ heartbeat: 2026-11-28 14:12:34Z  (7.39s)
 
 | locus | R0 | lifetime r | signal | phase | fit r2 |
 |---|---:|---:|---:|---|---:|
-| `ai.a1lane/a1lane` | 1.253 | 0.0818 | 2.0 | outbreak | 0.681 |
-| `kajisho5/ffmpeg-skill` | 1.241 | 0.10938 | 12149.0 | outbreak | 0.999 |
-| `lemomo-ai/lemo-opuscar` | 1.171 | 0.15848 | 22266.0 | outbreak | 0.989 |
-| `ai.audiopod/audiopod` | 1.14 | 0.01548 | 2.0 | outbreak | 0.748 |
-| `Ryze-AI-Adgent/open-seo-mcp-skills` | 1.126 | 0.10228 | 10585.0 | outbreak | 0.982 |
-| `Vincentwei1021/video-shotcraft` | 1.097 | 0.0761 | 23232.0 | outbreak | 0.992 |
-| `tigerless-labs/autoharness` | 1.075 | 0.05398 | 10604.0 | outbreak | 0.428 |
-| `titanwings/colleague-skill` | 1.068 | 0.04141 | 23822.0 | outbreak | 0.914 |
-| `mvanhorn/last30days-skill` | 1.066 | 0.03643 | 76642.0 | outbreak | 0.99 |
-| `pbakaus/impeccable` | 1.06 | 0.03094 | 118337.0 | outbreak | 0.982 |
+| `ai.a1lane/a1lane` | 1.251 | 0.07315 | 2.0 | outbreak | 0.701 |
+| `morluto/rea` | 1.24 | 0.05701 | 482878.0 | outbreak | 0.459 |
+| `kajisho5/ffmpeg-skill` | 1.231 | 0.10845 | 12499.0 | outbreak | 0.997 |
+| `zhouxiaoka/autoclip` | 1.228 | 0.01928 | 18450.0 | outbreak | 0.992 |
+| `lemomo-ai/lemo-opuscar` | 1.169 | 0.15629 | 22676.0 | outbreak | 0.988 |
+| `ai.audiopod/audiopod` | 1.14 | 0.01514 | 2.0 | outbreak | 0.748 |
+| `Ryze-AI-Adgent/open-seo-mcp-skills` | 1.126 | 0.10116 | 10585.0 | outbreak | 0.982 |
+| `Vincentwei1021/video-shotcraft` | 1.097 | 0.0756 | 23439.0 | outbreak | 0.992 |
+| `tigerless-labs/autoharness` | 1.075 | 0.05367 | 10604.0 | outbreak | 0.428 |
+| `titanwings/colleague-skill` | 1.068 | 0.04124 | 23822.0 | outbreak | 0.914 |
 
 ## brain
 - control plane: **RUN**
 - standing interests (priming): 10
-- observations scanned: 442 · crossed threshold: 64
-- live episodes: 130 · patterns 6 · abstractions 0 · skills 0
-- forgotten this beat: 103 · hypotheses raised: 20
+- observations scanned: 442 · crossed threshold: 61
+- live episodes: 8 · patterns 6 · abstractions 0 · skills 0
+- forgotten this beat: 75 · hypotheses raised: 20
 - learning-to-learning ratio: 0.0
 
 ## noticed without being asked
 
-- `ruvnet/ruflo` (0.4819) — connects to standing interests
-- `affaan-m/ECC` (0.4715) — connects to standing interests
-- `mksglu/context-mode` (0.4655) — connects to standing interests
-- `trailhq/Trail-Code` (0.461) — connects to standing interests
-- `tt-a1i/archify` (0.4571) — connects to standing interests
-- `xerj-org/xerj` (0.4544) — connects to standing interests
+- `ruvnet/ruflo` (0.4815) — connects to standing interests
+- `affaan-m/ECC` (0.4714) — connects to standing interests
+- `mksglu/context-mode` (0.4648) — connects to standing interests
+- `trailhq/Trail-Code` (0.4607) — connects to standing interests
+- `xerj-org/xerj` (0.4542) — connects to standing interests
+- `tt-a1i/archify` (0.4518) — connects to standing interests
 
 ## immune system
 - admitted this beat: 0

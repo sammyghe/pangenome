@@ -5,4 +5,4 @@ quiet for 60 days, because GitHub disables scheduled workflows
 in quiet repositories and the heartbeat cannot notice its own
 silence. See CONSTITUTION.md §12.
 
-last spore: 2026-11-01T13:37:47Z
+last spore: 2026-12-02T03:07:08Z

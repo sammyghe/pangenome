@@ -1,20 +1,20 @@
 # culture-01 — state
 
-heartbeat: 2026-12-12 20:44:32Z  (8.9s)
+heartbeat: 2026-12-13 19:56:30Z  (7.5s)
 
 ## body
 - capabilities in genome: 0
 - expressed (costing): 0
 - dormant (free): 0
 - swarm diversity: 0.0 nats — STABLE
-- observed mutation rate: 0.1719 (error threshold 0.231)
+- observed mutation rate: 0.1708 (error threshold 0.231)
 
 ## senses
-- mcp_registry: 269 loci
+- mcp_registry: 270 loci
 - github_skills: 179 loci
-- watching 760 loci with enough history to fit
+- watching 763 loci with enough history to fit
 
-- 742 of them have enough distinct days to fit a rate
+- 746 of them have enough distinct days to fit a rate
 
 ## fastest-spreading right now
 
@@ -22,34 +22,37 @@ heartbeat: 2026-12-12 20:44:32Z  (8.9s)
 
 | locus | R0 | lifetime r | signal | phase | fit r2 |
 |---|---:|---:|---:|---|---:|
-| `ai.a1lane/a1lane` | 1.176 | 0.03047 | 2.0 | outbreak | 0.728 |
-| `morluto/rea` | 1.171 | 0.05402 | 497362.0 | outbreak | 0.411 |
-| `lemomo-ai/lemo-opuscar` | 1.147 | 0.13264 | 28902.0 | outbreak | 0.989 |
-| `ai.audiopod/audiopod` | 1.14 | 0.01174 | 2.0 | outbreak | 0.748 |
-| `Ryze-AI-Adgent/open-seo-mcp-skills` | 1.126 | 0.08836 | 10585.0 | outbreak | 0.982 |
-| `Vincentwei1021/video-shotcraft` | 1.096 | 0.06963 | 26688.0 | outbreak | 0.994 |
-| `tigerless-labs/autoharness` | 1.075 | 0.04984 | 10604.0 | outbreak | 0.428 |
-| `titanwings/colleague-skill` | 1.068 | 0.03912 | 23822.0 | outbreak | 0.914 |
-| `ai.agentplaybooks/agentplaybooks` | 1.055 | 0.01633 | 2.0 | outbreak | 0.684 |
-| `citrolabs/ego-lite` | 1.047 | 0.04255 | 27579.0 | outbreak | 0.966 |
+| `ai.a1lane/a1lane` | 1.171 | 0.02923 | 2.0 | outbreak | 0.724 |
+| `lemomo-ai/lemo-opuscar` | 1.146 | 0.13118 | 29313.0 | outbreak | 0.988 |
+| `ai.audiopod/audiopod` | 1.14 | 0.01155 | 2.0 | outbreak | 0.748 |
+| `Ryze-AI-Adgent/open-seo-mcp-skills` | 1.126 | 0.08755 | 10585.0 | outbreak | 0.982 |
+| `Vincentwei1021/video-shotcraft` | 1.096 | 0.06921 | 26848.0 | outbreak | 0.994 |
+| `tigerless-labs/autoharness` | 1.075 | 0.04958 | 10604.0 | outbreak | 0.428 |
+| `titanwings/colleague-skill` | 1.068 | 0.03897 | 23822.0 | outbreak | 0.914 |
+| `ai.agentplaybooks/agentplaybooks` | 1.055 | 0.01596 | 2.0 | outbreak | 0.689 |
+| `citrolabs/ego-lite` | 1.047 | 0.04239 | 27691.0 | outbreak | 0.967 |
+| `ai.alphaquantlabs/propertycheck` | 1.047 | 0.01007 | 2.0 | outbreak | 0.35 |
 
 ## brain
 - control plane: **RUN**
 - standing interests (priming): 10
-- observations scanned: 448 · crossed threshold: 62
-- live episodes: 8 · patterns 6 · abstractions 0 · skills 0
-- forgotten this beat: 61 · hypotheses raised: 20
+- observations scanned: 449 · crossed threshold: 61
+- live episodes: 69 · patterns 6 · abstractions 0 · skills 0
+- forgotten this beat: 123 · hypotheses raised: 20
 - learning-to-learning ratio: 0.0
 
 ## noticed without being asked
 
-- `OthmanAdi/planning-with-files` (0.5442) — connects to standing interests; largely unseen before
-- `ai.actionplane/mcp` (0.5179) — connects to standing interests; largely unseen before
-- `ai.adequata/axolotl-agent-api` (0.5174) — connects to standing interests; largely unseen before
-- `ruvnet/ruflo` (0.4779) — connects to standing interests
-- `affaan-m/ECC` (0.471) — connects to standing interests
-- `mksglu/context-mode` (0.4598) — connects to standing interests
-- `xerj-org/xerj` (0.4527) — connects to standing interests
+- `cloudflare/security-audit-skill` (0.506) — connects to standing interests; largely unseen before
+- `VoltAgent/claude-code-skills` (0.4843) — connects to standing interests; largely unseen before
+- `OthmanAdi/planning-with-files` (0.4828) — connects to standing interests
+- `ruvnet/ruflo` (0.4777) — connects to standing interests
+- `affaan-m/ECC` (0.4709) — connects to standing interests
+- `mksglu/context-mode` (0.4596) — connects to standing interests
+- `trailhq/Trail-Code` (0.459) — connects to standing interests
+- `ai.actionplane/mcp` (0.4565) — connects to standing interests
+- `ai.adequata/axolotl-agent-api` (0.456) — connects to standing interests
+- `xerj-org/xerj` (0.4526) — connects to standing interests
 
 ## immune system
 - admitted this beat: 0

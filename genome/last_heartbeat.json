@@ -1,5 +1,5 @@
 {
-  "at": 1798115310.0656118,
+  "at": 1798200846.3519201,
   "organism": "culture-01",
   "wake": {
     "constitution_drift": true,
@@ -7,16 +7,16 @@
     "control": "RUN"
   },
   "sense": {
-    "mcp_registry": 284,
+    "mcp_registry": 282,
     "github_skills": 179
   },
   "perceive": {
-    "scanned": 463,
-    "remembered": 63,
+    "scanned": 461,
+    "remembered": 59,
     "opportunities": [
       {
         "subject": "ruvnet/ruflo",
-        "score": 0.4758,
+        "score": 0.4756,
         "verdict": "investigate",
         "signature": "github_skills:agent",
         "reason": "connects to standing interests",
@@ -73,13 +73,13 @@
           "workflows"
         ],
         "activation": 0.8083,
-        "novelty": 0.208,
+        "novelty": 0.2071,
         "surprise": 0.0,
-        "pop": 2.076
+        "pop": 2.088
       },
       {
         "subject": "affaan-m/ECC",
-        "score": 0.4705,
+        "score": 0.4704,
         "verdict": "investigate",
         "signature": "github_skills:agent",
         "reason": "connects to standing interests",
@@ -113,13 +113,55 @@
           "system"
         ],
         "activation": 0.8091,
-        "novelty": 0.1696,
+        "novelty": 0.1693,
         "surprise": 0.0,
-        "pop": 2.021
+        "pop": 2.035
+      },
+      {
+        "subject": "mcncarl/yichen-skills",
+        "score": 0.4674,
+        "verdict": "investigate",
+        "signature": "github_skills:mcp",
+        "reason": "connects to standing interests; largely unseen before",
+        "concepts": [
+          "agent-skills",
+          "ai-agents",
+          "antigravity",
+          "archiving",
+          "articles",
+          "automation",
+          "claude",
+          "claude-code",
+          "claude-skills",
+          "code",
+          "codex",
+          "creator-tools",
+          "data",
+          "douyin",
+          "mcncarl",
+          "mcncarl/yichen-skills",
+          "mcp",
+          "non-commercial",
+          "personal",
+          "plugin",
+          "publishing",
+          "skills",
+          "speech-to-text",
+          "transcription",
+          "wechat",
+          "wechat-official-account",
+          "wecom",
+          "xiaohongshu",
+          "yichen-skills"
+        ],
+        "activation": 0.577,
+        "novelty": 1.0,
+        "surprise": 0.0,
+        "pop": 2.004
       },
       {
         "subject": "erkamyaman/safe-anything",
-        "score": 0.4621,
+        "score": 0.461,
         "verdict": "investigate",
         "signature": "github_skills:agent",
         "reason": "connects to standing interests",
@@ -165,14 +207,14 @@
           "vulnerability-scanner",
           "xss"
         ],
-        "activation": 0.7599,
-        "novelty": 0.2943,
+        "activation": 0.76,
+        "novelty": 0.287,
         "surprise": 0.0,
-        "pop": 1.934
+        "pop": 1.938
       },
       {
         "subject": "mksglu/context-mode",
-        "score": 0.4575,
+        "score": 0.4574,
         "verdict": "investigate",
         "signature": "github_skills:agent",
         "reason": "connects to standing interests",
@@ -224,13 +266,13 @@
           "zero"
         ],
         "activation": 0.7734,
-        "novelty": 0.2144,
+        "novelty": 0.2133,
         "surprise": 0.0,
-        "pop": 1.887
+        "pop": 1.901
       },
       {
         "subject": "xerj-org/xerj",
-        "score": 0.4516,
+        "score": 0.4515,
         "verdict": "investigate",
         "signature": "github_skills:agent",
         "reason": "connects to standing interests",
@@ -285,15 +327,15 @@
           "xerj-org/xerj"
         ],
         "activation": 0.7674,
-        "novelty": 0.1969,
+        "novelty": 0.1963,
         "surprise": 0.0,
-        "pop": 1.826
+        "pop": 1.84
       }
     ],
     "interests": 10
   },
-  "watching": 795,
-  "fittable": 776,
+  "watching": 799,
+  "fittable": 777,
   "outbreaks": [
     {
       "locus": "ai.ailattice/ailattice",
@@ -304,7 +346,7 @@
       "fit_r2": 0.71,
       "R0": 1.244,
       "doubling_days": 19.86,
-      "lifetime_r": 0.07107,
+      "lifetime_r": 0.06452,
       "signal": 2.0,
       "K": null,
       "saturation": null,
@@ -322,7 +364,7 @@
       "fit_r2": 0.748,
       "R0": 1.14,
       "doubling_days": 34.54,
-      "lifetime_r": 0.0098,
+      "lifetime_r": 0.00967,
       "signal": 2.0,
       "K": null,
       "saturation": null,
@@ -330,42 +372,6 @@
       "confidence": "established",
       "days_until_indicative": 0,
       "source": "mcp_registry"
-    },
-    {
-      "locus": "morluto/rea",
-      "observations": 78,
-      "distinct_days": 77,
-      "span_days": 78.03,
-      "r_per_day": 0.01876,
-      "fit_r2": 0.379,
-      "R0": 1.131,
-      "doubling_days": 36.94,
-      "lifetime_r": 0.05164,
-      "signal": 509464.0,
-      "K": null,
-      "saturation": null,
-      "phase": "outbreak",
-      "confidence": "established",
-      "days_until_indicative": 0,
-      "source": "github_skills"
-    },
-    {
-      "locus": "lemomo-ai/lemo-opuscar",
-      "observations": 40,
-      "distinct_days": 39,
-      "span_days": 48.97,
-      "r_per_day": 0.01813,
-      "fit_r2": 0.975,
-      "R0": 1.127,
-      "doubling_days": 38.23,
-      "lifetime_r": 0.1167,
-      "signal": 32786.0,
-      "K": null,
-      "saturation": null,
-      "phase": "outbreak",
-      "confidence": "established",
-      "days_until_indicative": 0,
-      "source": "github_skills"
     },
     {
       "locus": "Ryze-AI-Adgent/open-seo-mcp-skills",
@@ -376,7 +382,7 @@
       "fit_r2": 0.982,
       "R0": 1.126,
       "doubling_days": 38.4,
-      "lifetime_r": 0.07952,
+      "lifetime_r": 0.07885,
       "signal": 10585.0,
       "K": null,
       "saturation": null,
@@ -386,15 +392,33 @@
       "source": "github_skills"
     },
     {
+      "locus": "lemomo-ai/lemo-opuscar",
+      "observations": 41,
+      "distinct_days": 40,
+      "span_days": 49.96,
+      "r_per_day": 0.01792,
+      "fit_r2": 0.975,
+      "R0": 1.125,
+      "doubling_days": 38.69,
+      "lifetime_r": 0.11556,
+      "signal": 33194.0,
+      "K": null,
+      "saturation": null,
+      "phase": "outbreak",
+      "confidence": "established",
+      "days_until_indicative": 0,
+      "source": "github_skills"
+    },
+    {
       "locus": "ai.a1lane/a1lane",
-      "observations": 51,
-      "distinct_days": 50,
-      "span_days": 50.99,
-      "r_per_day": 0.01763,
-      "fit_r2": 0.661,
-      "R0": 1.123,
-      "doubling_days": 39.31,
-      "lifetime_r": 0.02015,
+      "observations": 52,
+      "distinct_days": 51,
+      "span_days": 51.98,
+      "r_per_day": 0.01712,
+      "fit_r2": 0.655,
+      "R0": 1.12,
+      "doubling_days": 40.48,
+      "lifetime_r": 0.01958,
       "signal": 2.0,
       "K": null,
       "saturation": null,
@@ -405,17 +429,17 @@
     },
     {
       "locus": "Vincentwei1021/video-shotcraft",
-      "observations": 126,
-      "distinct_days": 125,
-      "span_days": 129.28,
-      "r_per_day": 0.01337,
+      "observations": 127,
+      "distinct_days": 126,
+      "span_days": 130.27,
+      "r_per_day": 0.01333,
       "fit_r2": 0.993,
-      "R0": 1.094,
-      "doubling_days": 51.84,
-      "lifetime_r": 0.06497,
-      "signal": 28764.0,
-      "K": 141357.4,
-      "saturation": 0.2035,
+      "R0": 1.093,
+      "doubling_days": 51.98,
+      "lifetime_r": 0.0646,
+      "signal": 28949.0,
+      "K": 130480.0,
+      "saturation": 0.2219,
       "phase": "outbreak",
       "confidence": "established",
       "days_until_indicative": 0,
@@ -430,7 +454,7 @@
       "fit_r2": 0.428,
       "R0": 1.075,
       "doubling_days": 64.73,
-      "lifetime_r": 0.0469,
+      "lifetime_r": 0.04666,
       "signal": 10604.0,
       "K": null,
       "saturation": null,
@@ -448,7 +472,7 @@
       "fit_r2": 0.914,
       "R0": 1.068,
       "doubling_days": 71.79,
-      "lifetime_r": 0.03742,
+      "lifetime_r": 0.03729,
       "signal": 23822.0,
       "K": null,
       "saturation": null,
@@ -459,19 +483,37 @@
     },
     {
       "locus": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-      "observations": 16,
-      "distinct_days": 15,
-      "span_days": 16.81,
-      "r_per_day": 0.00808,
-      "fit_r2": 0.934,
-      "R0": 1.057,
-      "doubling_days": 85.81,
-      "lifetime_r": 0.08137,
-      "signal": 13127.0,
+      "observations": 17,
+      "distinct_days": 16,
+      "span_days": 17.8,
+      "r_per_day": 0.00787,
+      "fit_r2": 0.937,
+      "R0": 1.055,
+      "doubling_days": 88.03,
+      "lifetime_r": 0.0807,
+      "signal": 13153.0,
       "K": null,
       "saturation": null,
       "phase": "outbreak",
       "confidence": "indicative",
+      "days_until_indicative": 0,
+      "source": "github_skills"
+    },
+    {
+      "locus": "heygen-com/hyperframes",
+      "observations": 46,
+      "distinct_days": 45,
+      "span_days": 45.93,
+      "r_per_day": 0.00736,
+      "fit_r2": 0.977,
+      "R0": 1.052,
+      "doubling_days": 94.12,
+      "lifetime_r": 0.04008,
+      "signal": 113631.0,
+      "K": null,
+      "saturation": null,
+      "phase": "outbreak",
+      "confidence": "established",
       "days_until_indicative": 0,
       "source": "github_skills"
     }
@@ -489,13 +531,13 @@
     "cost_units": 0
   },
   "sleep": {
-    "rehearsed": 195,
+    "rehearsed": 65,
     "patterns": 6,
     "abstractions": 0,
     "skills": 0,
     "hypotheses": 20,
-    "forgotten": 62,
-    "live_episodes": 9,
+    "forgotten": 60,
+    "live_episodes": 68,
     "learning_ratio": 0.0
   },
   "identity": {
@@ -505,7 +547,7 @@
     "master": null,
     "diversity_nats": 0.0,
     "error_threshold": 0.231,
-    "observed_mu": 0.1679,
+    "observed_mu": 0.1668,
     "status": "STABLE"
   },
   "attention": {
@@ -513,5 +555,5 @@
     "useful": 0,
     "precision": null
   },
-  "seconds": 7.97
+  "seconds": 8.12
 }
